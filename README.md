@@ -1,4 +1,6 @@
 # Zoom Search
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-goofrey-zoom-search-5e397cf7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-goofrey-zoom-search-5e397cf7)
+
 
 <table>
   <tr>
